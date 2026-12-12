@@ -1,0 +1,1 @@
+{"name":"oakwood/streaming-platform","description":"OAKWOOD streaming discovery platform","type":"project","require":{"php":"^8.2","ext-pdo":"*","ext-pdo_mysql":"*","ext-json":"*"}}
